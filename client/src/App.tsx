@@ -1,5 +1,5 @@
 import { Switch, Route, useLocation } from "wouter";
-import { useEffect } from "react";
+import React, { useEffect } from "react";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -19,11 +19,11 @@ import SearchPage from "@/pages/search";
 // Protected Route Component
 function ProtectedRoute({ component: Component, ...props }: { component: React.ComponentType<any>, [key: string]: any }) {
   const { user } = useAuth();
-  
+
   if (!user) {
     return <AuthPage />;
   }
-  
+
   return <Component {...props} />;
 }
 
@@ -31,17 +31,17 @@ function ProtectedRoute({ component: Component, ...props }: { component: React.C
 function PublicRoute({ component: Component, redirectTo = "/home", ...props }: { component: React.ComponentType<any>, redirectTo?: string, [key: string]: any }) {
   const { user } = useAuth();
   const [, setLocation] = useLocation();
-  
+
   useEffect(() => {
     if (user) {
       setLocation(redirectTo);
     }
   }, [user, redirectTo, setLocation]);
-  
+
   if (user) {
     return null;
   }
-  
+
   return <Component {...props} />;
 }
 
@@ -50,14 +50,14 @@ function Router() {
     <Switch>
       {/* Index route - Auth page for unauthenticated users */}
       <Route path="/" component={(props) => <PublicRoute component={AuthPage} {...props} />} />
-      
+
       {/* Auth routes - only accessible when not logged in */}
       <Route path="/auth" component={(props) => <PublicRoute component={AuthPage} {...props} />} />
       <Route path="/signin" component={(props) => <PublicRoute component={AuthPage} {...props} />} />
       <Route path="/signup" component={(props) => <PublicRoute component={AuthPage} {...props} />} />
       <Route path="/forgot-password" component={(props) => <PublicRoute component={ForgotPassword} redirectTo="/home" {...props} />} />
       <Route path="/reset-password" component={(props) => <PublicRoute component={ResetPassword} redirectTo="/home" {...props} />} />
-      
+
       {/* Protected routes - require authentication */}
       <Route path="/home" component={(props) => <ProtectedRoute component={Home} {...props} />} />
       <Route path="/search" component={(props) => <ProtectedRoute component={SearchPage} {...props} />} />

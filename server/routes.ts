@@ -499,6 +499,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const user = await storage.createUser(validatedData);
       res.status(201).json(user);
     } catch (error) {
+      console.error('Create user error:', error);
+      if ((error as any)?.code === '42P01') {
+        return res.status(500).json({ message: "Database not initialized. Run `npm run db:push` to create tables." });
+      }
+      if ((error as any)?.message?.includes('gen_random_uuid')) {
+        return res.status(500).json({ message: "Database missing pgcrypto extension. Run `CREATE EXTENSION IF NOT EXISTS \"pgcrypto\";` on the database." });
+      }
       if (error instanceof z.ZodError) {
         return res.status(400).json({ message: "Invalid user data", errors: error.errors });
       }
