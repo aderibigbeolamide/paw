@@ -1,0 +1,91 @@
+
+      /////////////////////
+   ///////////////////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////        Curious and driven?
+  ///////////////@@@@@@@///////        Work with us!
+  ///////////////@@@@@@@///////
+  ///////////////@@@@@@@///////        https://join.replit.com/hack.with.us
+  ////////@@@@@@@//////////////
+  ////////@@@@@@@//////////////
+  ////////@@@@@@#//////////////
+   ///////////////////////////
+      /////////////////////
+      
+_app-e6bd723799b3a3fb.js:13 [LaunchDarkly] LaunchDarkly client initialized
+65Tracking Prevention blocked access to storage for <URL>.
+9732-bc03b2d56769d59f.js:1 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://replit.com/public/fonts/replit-icons.woff
+framework-5aa35b0080079112.js:1  Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'ambient-light-sensor'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'battery'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'execution-while-not-rendered'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'execution-while-out-of-viewport'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'layout-animations'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'legacy-image-formats'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'navigation-override'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'oversized-images'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'publickey-credentials'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'speaker-selection'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'unoptimized-images'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'unsized-media'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Unrecognized feature: 'pointer-lock'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Allow attribute will take precedence over 'allowfullscreen'.
+_ @ framework-5aa35b0080079112.js:1
+framework-5aa35b0080079112.js:1  Allow attribute will take precedence over 'allowpaymentrequest'.
+_ @ framework-5aa35b0080079112.js:1
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'ambient-light-sensor'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'battery'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'execution-while-not-rendered'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'execution-while-out-of-viewport'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'layout-animations'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'legacy-image-formats'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'navigation-override'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'oversized-images'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'publickey-credentials'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'speaker-selection'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'unoptimized-images'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Unrecognized feature: 'unsized-media'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Allow attribute will take precedence over 'allowfullscreen'.
+4f7e9cb3-5859-457f-9b1d-526990f6d199-00-1cov0m0kmn7k2.spock.replit.dev/__replco/workspace_iframe.html?initialPath=%2F&id=%3Ar23%3A:32  Allow attribute will take precedence over 'allowpaymentrequest'.
+Exusly-PWA:1 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://replit.com/public/fonts/ibm-plex-sans-v8-latin-600.woff2
+recaptcha__en.js:56 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxK.woff2
+recaptcha__en.js:56 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4.woff2
+Exusly-PWA:1 Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.
+workspace_iframe.html:32  Error while parsing the 'sandbox' attribute: 'allow-downloads-without-user-activation' is an invalid sandbox flag.
+forgot-password:174 SW registered:  ServiceWorkerRegistration
+forgot-password.tsx:38 Forgot password response: Object
+forgot-password.tsx:42 Development mode detected, attempting EmailJS...
+emailjs.ts:62 All import.meta.env keys: Array(8)
+emailjs.ts:63 All import.meta.env: Object
+emailjs.ts:70 EmailJS Config Check: Object
+emailjs.ts:77 Raw environment check: Object
+emailjs.ts:92 Creating EmailJS service with config
+forgot-password.tsx:48 EmailJS service created successfully, sending email...
+emailjs.ts:38 Sending EmailJS with params: Object
+api.emailjs.com/api/v1.0/email/send:1   Failed to load resource: the server responded with a status of 400 ()
+emailjs.ts:53  EmailJS Error details: EmailJSResponseStatus
+sendPasswordResetEmail @ emailjs.ts:53
+forgot-password.tsx:57 EmailJS send result: false
+forgot-password.tsx:67 EmailJS failed to send email, showing fallback
+[NEW] Explain Console errors by using Copilot in Edge: click
+         
+         to explain an error. 
+        Learn more
+        Don't show again
+stallwart.build.js:1 stallwart: failed ping 1
